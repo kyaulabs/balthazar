@@ -1,3 +1,26 @@
-# Visual Studio cache directory
-*/.vs/
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+
+# Logs
+logs/*.log
+
+# IDE
 .vs/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
